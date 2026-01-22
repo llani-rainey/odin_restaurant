@@ -4,6 +4,8 @@ A small single-page restaurant website built as part of **The Odin Project** “
 The page content is rendered dynamically with JavaScript and switched via tab buttons (Home / Menu / About).  
 Bundled with **Webpack** (JS, CSS, images).
 
+Live: https://llani-rainey.github.io/odin_restaurant/
+
 ## Features
 - Tab navigation (no page reloads)
 - DOM built via JS modules (`home.js`, `menu.js`, `about.js`)
